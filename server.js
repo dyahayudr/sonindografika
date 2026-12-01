@@ -86,6 +86,62 @@ app.use((req, res, next) => {
   next();
 });
 
+// ---------------- Mode maintenance (lihat data/maintenance.js) ----------------
+const crypto = require('crypto');
+const maintenance = require('./data/maintenance');
+const PREVIEW_COOKIE = 'lp_preview';
+
+const maintenanceOn = () => {
+  const env = String(process.env.MAINTENANCE || '').toLowerCase();
+  if (['on', '1', 'true', 'yes'].includes(env)) return true;
+  if (['off', '0', 'false', 'no'].includes(env)) return false;
+  return Boolean(maintenance.enabled);
+};
+const sha256 = (s) => crypto.createHash('sha256').update(String(s)).digest('hex');
+const validPreviewKey = (key) => {
+  if (!key || !maintenance.previewKeySha256) return false;
+  const a = Buffer.from(sha256(key), 'hex');
+  const b = Buffer.from(maintenance.previewKeySha256, 'hex');
+  return a.length === b.length && crypto.timingSafeEqual(a, b);
+};
+const readCookie = (req, name) => {
+  const m = (req.headers.cookie || '').match(new RegExp('(?:^|;\\s*)' + name + '=([^;]+)'));
+  return m ? decodeURIComponent(m[1]) : null;
+};
+
+app.use((req, res, next) => {
+  if (process.env.STATIC_BUILD) return next(); // build GitHub Pages tidak terpengaruh
+
+  // Aktif/nonaktifkan pratinjau pemilik lewat ?preview=<kunci> atau ?preview=off
+  if (typeof req.query.preview === 'string') {
+    const back = req.path; // buang query dari URL setelah set cookie
+    if (req.query.preview === 'off') {
+      res.set('Set-Cookie', `${PREVIEW_COOKIE}=; Path=/; Max-Age=0; HttpOnly; Secure; SameSite=Lax`);
+      return res.redirect(302, back);
+    }
+    if (validPreviewKey(req.query.preview)) {
+      res.set('Set-Cookie', `${PREVIEW_COOKIE}=${encodeURIComponent(req.query.preview)}; Path=/; Max-Age=${7 * 24 * 3600}; HttpOnly; Secure; SameSite=Lax`);
+      return res.redirect(302, back);
+    }
+  }
+
+  if (!maintenanceOn()) return next();
+  if (['/robots.txt', '/sitemap.xml'].includes(req.path)) return next();
+
+  if (validPreviewKey(readCookie(req, PREVIEW_COOKIE))) {
+    res.locals.maintenancePreview = true; // tampilkan label kecil "Mode pratinjau"
+    res.set('Cache-Control', 'no-store');
+    return next();
+  }
+
+  res.status(503).set({
+    'Retry-After': String(maintenance.retryAfterSeconds || 3600),
+    'Cache-Control': 'no-store',
+    'X-Robots-Tag': 'noindex',
+  });
+  return res.render('maintenance', { m: maintenance, title: `${maintenance.title} – ${site.name}` });
+});
+
 // Schema.org Organization / LocalBusiness (dipakai di semua halaman)
 const orgSchema = {
   '@context': 'https://schema.org',

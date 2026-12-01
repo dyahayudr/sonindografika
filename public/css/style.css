@@ -498,6 +498,26 @@ td:first-child { color: var(--text); }
   body.rack-in-view .wa-float { opacity: 0; visibility: hidden; transform: translateY(16px) scale(.85); pointer-events: none; }
 }
 
+/* Mode maintenance */
+.maint { min-height: 100vh; display: grid; place-items: center; align-content: center; gap: 20px; padding: 40px 16px; text-align: center; }
+.maint-card { width: 100%; max-width: 640px; padding: clamp(28px, 6vw, 56px); display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.maint-logo { width: 72px; height: 72px; filter: drop-shadow(0 12px 30px rgba(109, 91, 255, .45)); }
+.maint-brand { font-weight: 700; letter-spacing: .08em; font-size: 14px; color: var(--muted); }
+.maint-title { font-size: clamp(40px, 8vw, 64px); margin: 6px 0 2px; }
+.maint-text { margin: 0 auto; max-width: 46ch; }
+.maint-until { color: var(--muted); font-size: 15px; }
+.maint-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 10px; }
+.maint-contact { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 22px; margin-top: 8px; font-size: 14.5px; color: var(--muted); }
+.maint-contact li { display: inline-flex; align-items: center; gap: 8px; }
+.maint-contact a:hover { color: var(--text); }
+.maint-social { justify-content: center; margin-top: 4px; }
+.maint-foot { font-size: 13px; color: var(--muted-2); }
+@media (max-width: 640px) { .maint-actions .d-btn { flex: 1 1 100%; } }
+
+/* Label untuk pemilik saat melihat situs selama maintenance */
+.preview-badge { position: fixed; left: 16px; bottom: 16px; z-index: 95; padding: 8px 14px; border-radius: 999px; font-size: 13px; font-weight: 600; background: #ffc861; color: #2a1a00; box-shadow: 0 10px 30px -10px rgba(0, 0, 0, .6); }
+.preview-badge a { text-decoration: underline; margin-left: 6px; }
+
 /* 404 */
 .notfound { text-align: center; padding: 120px 0 160px; }
 .notfound .display { font-size: clamp(90px, 18vw, 200px); }

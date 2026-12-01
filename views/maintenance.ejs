@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id" data-theme="limaplastik">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title><%= title %></title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="<%= m.message %>">
+  <meta name="theme-color" content="#0b0612">
+  <link rel="icon" href="/img/favicon-64.png" type="image/png" sizes="64x64">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/app.css?v=<%= assetVersion %>">
+  <link rel="stylesheet" href="/css/style.css?v=<%= assetVersion %>">
+</head>
+<body class="maintenance-page">
+<div class="bg-glow" aria-hidden="true"></div>
+<main class="maint" id="main">
+  <div class="maint-card card">
+    <img class="maint-logo" src="/img/logo-icon.png" alt="Logo <%= site.name %>" width="72" height="72">
+    <p class="maint-brand"><%= site.name %></p>
+    <span class="eyebrow"><span class="dot"></span> <%= m.title %></span>
+    <h1 class="display maint-title">Kami sedang<br>berbenah</h1>
+    <p class="lead maint-text"><%= m.message %></p>
+    <% if (m.until) { %><p class="maint-until">Perkiraan kembali: <strong><%= m.until %></strong></p><% } %>
+
+    <div class="maint-actions">
+      <a class="d-btn d-btn-neutral d-btn-lg" href="<%= site.whatsappLink() %>" target="_blank" rel="noopener">
+        <%- include('partials/icon', { name: 'whatsapp', s: 20 }) %> Chat WhatsApp
+      </a>
+      <a class="d-btn d-btn-outline d-btn-lg" href="tel:<%= site.phone.replace(/\s/g, '') %>">
+        <%- include('partials/icon', { name: 'phone', s: 18 }) %> <%= site.phone %>
+      </a>
+    </div>
+
+    <ul class="maint-contact">
+      <li><%- include('partials/icon', { name: 'mail', s: 16 }) %><a href="mailto:<%= site.email %>"><%= site.email %></a></li>
+      <li><%- include('partials/icon', { name: 'pin', s: 16 }) %><a href="<%= site.mapsUrl %>" target="_blank" rel="noopener"><%= site.address.locality %>, <%= site.address.region %></a></li>
+    </ul>
+
+    <ul class="social-row maint-social" aria-label="Media sosial">
+      <% site.socials.slice(0, 2).forEach(function (s) { %>
+        <li><a href="<%= s.url %>" target="_blank" rel="noopener" aria-label="<%= s.name %>"><%- include('partials/icon', { name: s.icon, s: 18 }) %></a></li>
+      <% }) %>
+    </ul>
+  </div>
+  <p class="maint-foot">© <%= year %> <%= site.name %> · <%= site.tagline %></p>
+</main>
+</body>
+</html>

@@ -58,6 +58,9 @@
   </div>
 </footer>
 
+<% if (typeof maintenancePreview !== 'undefined' && maintenancePreview) { %>
+<div class="preview-badge" role="status">Mode maintenance AKTIF · Anda melihat pratinjau<a href="?preview=off">Keluar</a></div>
+<% } %>
 <a class="wa-float" href="<%= site.whatsappLink() %>" target="_blank" rel="noopener" aria-label="Chat WhatsApp">
   <%- include('icon', { name: 'whatsapp', s: 28 }) %>
 </a>
