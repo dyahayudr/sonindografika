@@ -15,8 +15,8 @@ module.exports = {
 
   title: 'Sedang Perbaikan',
   message:
-    'Website LIMA PLASTIK sedang kami perbarui agar lebih nyaman digunakan. ' +
-    'Untuk pemesanan dan konsultasi plastik laundry, tim kami tetap siap melayani lewat WhatsApp.',
+    'Website LIMA PLASTIK sedang dalam pemeliharaan agar lebih nyaman digunakan. ' +
+    'Silakan kunjungi kembali beberapa saat lagi.',
   // Teks perkiraan selesai (opsional, kosongkan jika tidak ingin ditampilkan)
   until: '',
   // Detik yang disarankan ke mesin pencari sebelum mencoba lagi (header Retry-After)
