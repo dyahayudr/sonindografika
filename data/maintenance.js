@@ -11,7 +11,7 @@
 // =====================================================================
 
 module.exports = {
-  enabled: true,
+  enabled: false,
 
   title: 'Sedang Perbaikan',
   message:
