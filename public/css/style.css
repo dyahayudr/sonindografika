@@ -374,7 +374,8 @@ button:where(:not(.d-btn)) { font: inherit; color: inherit; cursor: pointer; }
 .article-featured { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 32px; padding: 40px; align-items: center; }
 .article-featured h3 { font-size: clamp(24px, 3vw, 34px); font-weight: 400; }
 .article-featured .art { aspect-ratio: 16 / 10; border-radius: 20px; background: radial-gradient(circle at 30% 40%, rgba(214, 75, 214, .45), transparent 50%), radial-gradient(circle at 70% 60%, rgba(109, 91, 255, .55), transparent 55%), var(--bg-2); display: grid; place-items: center; border: 1px solid var(--border); }
-.article-featured .art img { width: 46%; }
+.article-featured .art { overflow: hidden; }
+.article-featured .art img { width: 100%; height: 100%; object-fit: cover; }
 
 /* Article detail */
 .page-hero { padding: 48px 0 24px; }

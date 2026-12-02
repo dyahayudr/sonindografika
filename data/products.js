@@ -1,4 +1,4 @@
-// Data produk. Ganti `image` dengan foto asli (mis. /img/produk/kresek-hd.jpg) bila sudah ada.
+// Data bahan & produk LIMA PLASTIK (fokus plastik laundry).
 
 const materials = {
   hd: {
@@ -6,21 +6,20 @@ const materials = {
     name: 'Plastik HD',
     fullName: 'HDPE (High Density Polyethylene)',
     summary:
-      'Plastik HD bertekstur doff/buram, ringan, kaku saat diremas, dan sangat kuat menahan beban meski tipis. Pilihan utama untuk kantong belanja dan kemasan yang butuh daya angkut tinggi.',
+      'Plastik HD bertekstur doff, ringan, dan sangat kuat menahan beban meski tipis. Pas untuk kantong jinjing laundry yang ditenteng pelanggan, dari cucian 1 kg sampai bed cover.',
     advantages: [
-      'Kuat menahan beban berat walau ketebalannya tipis',
-      'Tahan sobek dan tidak mudah melar',
-      'Tahan terhadap minyak, air, dan banyak bahan kimia ringan',
-      'Permukaan doff, nyaman dicetak sablon logo',
-      'Lebih ekonomis per lembar untuk kebutuhan volume besar',
+      'Kuat menahan beban cucian walau ketebalannya tipis',
+      'Tahan sobek dan tidak mudah melar saat dijinjing',
+      'Tahan air, cucian tetap terlindungi saat dibawa pulang',
+      'Permukaan doff, sablon motif laundry tampak jelas',
+      'Ekonomis untuk kebutuhan laundry harian',
       'Dapat didaur ulang (kode daur ulang 2)',
     ],
     uses: [
-      'Kantong kresek belanja minimarket, toko, dan pasar',
-      'Kantong laundry dan kantong pakaian',
-      'Plastik sampah dan kantong roll',
-      'Kemasan makanan kering & bahan pokok (beras, gula, tepung)',
-      'Kantong apotek, toko bangunan, dan ekspedisi',
+      'Kantong jinjing cucian kiloan 1–8 kg',
+      'Kantong bed cover, selimut, dan sprei',
+      'Kantong antar-jemput laundry',
+      'Kantong cucian satuan dan dry clean',
     ],
   },
   pp: {
@@ -28,21 +27,20 @@ const materials = {
     name: 'Plastik PP',
     fullName: 'PP (Polypropylene)',
     summary:
-      'Plastik PP bening, jernih, dan mengkilap sehingga isi kemasan terlihat jelas dan tampak premium. Lebih tahan panas dibanding plastik PE dan umum dipakai sebagai kemasan makanan.',
+      'Plastik PP bening, jernih, dan mengkilap sehingga pakaian yang sudah dilipat terlihat bersih dan rapi. Pilihan utama untuk membungkus cucian laundry sebelum diserahkan ke pelanggan.',
     advantages: [
-      'Sangat bening dan mengkilap, produk terlihat menarik',
-      'Lebih tahan panas dibanding plastik PE',
-      'Tersedia bahan food grade untuk kemasan makanan',
-      'Kaku dan rapi, kemasan tidak mudah kusut',
-      'Mudah di-seal panas sehingga kemasan rapat',
+      'Bening dan mengkilap, cucian tampak bersih dan rapi',
+      'Kaku sehingga lipatan pakaian tetap terjaga',
+      'Mudah ditutup rapat dengan seal panas',
+      'Melindungi pakaian dari debu dan kelembapan',
+      'Tersedia polos dan sablon motif laundry',
       'Dapat didaur ulang (kode daur ulang 5)',
     ],
     uses: [
-      'Kemasan roti, kue, snack, dan keripik',
-      'Kemasan es, minuman, dan makanan siap saji',
-      'Pembungkus pakaian, kain, dan aksesoris',
-      'Kemasan souvenir, hampers, dan produk display',
-      'Kemasan alat tulis dan produk retail',
+      'Membungkus pakaian kiloan yang sudah dilipat',
+      'Kemasan cucian satuan seperti kemeja dan kaos',
+      'Pembungkus sprei, handuk, dan selimut tipis',
+      'Kemasan hasil setrika agar tetap rapi',
     ],
   },
 };

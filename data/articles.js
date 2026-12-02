@@ -1,236 +1,242 @@
-// Artikel untuk SEO & AIO (AI Overview / mesin jawaban AI).
+// Artikel untuk SEO & AIO (AI Overview / mesin jawaban AI), fokus plastik laundry.
 // Setiap artikel punya: ringkasan "jawaban singkat" di awal, heading terstruktur,
 // dan FAQ (dipasang sebagai schema FAQPage) agar mudah dikutip mesin pencari & AI.
+// Data ukuran & isi per kg mengikuti katalog resmi LIMA PLASTIK (lihat data/products.js).
 
 const articles = [
   {
     slug: 'perbedaan-plastik-hd-dan-pp',
-    title: 'Perbedaan Plastik HD dan PP: Mana yang Tepat untuk Usaha Anda?',
+    title: 'Perbedaan Plastik HD dan PP untuk Laundry: Mana yang Cocok?',
     description:
-      'Pahami perbedaan plastik HD (HDPE) dan PP (polypropylene) dari tampilan, kekuatan, ketahanan panas, hingga kegunaannya agar tidak salah memilih kemasan.',
+      'Kenali perbedaan plastik PP dan HD untuk usaha laundry: PP Kantong untuk membungkus cucian terlipat, HD Jinjing 3 Jari untuk dibawa pulang pelanggan.',
     category: 'Panduan Bahan',
     date: '2026-09-02',
-    keywords: ['perbedaan plastik HD dan PP', 'plastik HDPE', 'plastik polypropylene', 'plastik kemasan'],
+    updated: '2026-12-02',
+    keywords: ['perbedaan plastik HD dan PP', 'plastik laundry', 'plastik PP kantong laundry', 'plastik HD jinjing laundry'],
     summary:
-      'Plastik HD (HDPE) bertekstur doff, kuat menahan beban, dan cocok untuk kantong belanja atau kemasan barang berat. Plastik PP (polypropylene) bening mengkilap, lebih tahan panas, dan cocok untuk kemasan makanan atau produk yang perlu terlihat jelas.',
+      'Untuk laundry, plastik PP dan HD punya tugas berbeda. Plastik PP bening dipakai untuk membungkus cucian yang sudah dilipat agar terlihat bersih dan rapi. Plastik HD yang kuat dipakai sebagai kantong jinjing untuk membawa cucian pulang. Banyak laundry memakai keduanya sekaligus.',
     body: `
-<h2>Apa itu plastik HD?</h2>
-<p>Plastik HD atau <strong>HDPE (High Density Polyethylene)</strong> adalah jenis polietilena dengan kepadatan tinggi. Ciri khasnya mudah dikenali: permukaannya <em>doff</em> atau sedikit buram, terasa kaku dan berbunyi "kresek" saat diremas, namun sangat kuat walaupun tipis. Di Indonesia, plastik HD paling sering dijumpai sebagai kantong kresek belanja.</p>
+<h2>Plastik PP: pembungkus cucian yang rapi</h2>
+<p>Plastik PP (<strong>polypropylene</strong>) bening, jernih, dan mengkilap. Saat dipakai membungkus pakaian yang sudah dilipat, cucian terlihat bersih dan lipatannya tetap terjaga karena plastiknya kaku. Produk kami untuk kebutuhan ini adalah <a href="/produk#pp-kantong">Plastik PP Kantong</a>.</p>
 
-<h2>Apa itu plastik PP?</h2>
-<p>Plastik PP atau <strong>polypropylene</strong> adalah plastik yang sangat bening, jernih, dan mengkilap. PP lebih tahan panas dibanding plastik PE, sehingga banyak dipakai sebagai kemasan makanan seperti roti, kue, snack, hingga es dan minuman.</p>
+<h2>Plastik HD: kantong jinjing yang kuat</h2>
+<p>Plastik HD (<strong>HDPE</strong>) bertekstur doff, ringan, dan sangat kuat menahan beban walau tipis. Karena itu cocok sebagai kantong yang ditenteng pelanggan saat membawa cucian pulang. Produk kami untuk kebutuhan ini adalah <a href="/produk#hd-jinjing-3-jari">Plastik HD Jinjing 3 Jari</a>, dengan pegangan 3 lubang jari.</p>
 
-<h2>Tabel perbandingan plastik HD vs PP</h2>
+<h2>Tabel perbandingan untuk usaha laundry</h2>
 <div class="table-wrap">
 <table>
-  <thead><tr><th>Aspek</th><th>Plastik HD</th><th>Plastik PP</th></tr></thead>
+  <thead><tr><th>Aspek</th><th>Plastik PP Kantong</th><th>Plastik HD Jinjing 3 Jari</th></tr></thead>
   <tbody>
-    <tr><td>Tampilan</td><td>Doff / buram</td><td>Bening & mengkilap</td></tr>
-    <tr><td>Kekuatan beban</td><td>Sangat kuat</td><td>Sedang</td></tr>
-    <tr><td>Ketahanan panas</td><td>Sedang</td><td>Lebih tinggi</td></tr>
-    <tr><td>Kelenturan</td><td>Lentur, tidak mudah sobek</td><td>Kaku, rapi</td></tr>
-    <tr><td>Kode daur ulang</td><td>2</td><td>5</td></tr>
-    <tr><td>Kegunaan utama</td><td>Kantong belanja, sampah, laundry</td><td>Kemasan makanan, pakaian, display</td></tr>
+    <tr><td>Tampilan</td><td>Bening &amp; mengkilap</td><td>Doff, bisa polos atau sablon</td></tr>
+    <tr><td>Fungsi utama</td><td>Membungkus cucian terlipat</td><td>Kantong untuk dibawa pulang</td></tr>
+    <tr><td>Kekuatan beban</td><td>Sedang</td><td>Sangat kuat</td></tr>
+    <tr><td>Ukuran tersedia</td><td>30x50 s/d 60x100</td><td>Laundry 1–8 kg &amp; bed cover</td></tr>
+    <tr><td>Kode daur ulang</td><td>5</td><td>2</td></tr>
   </tbody>
 </table>
 </div>
 
-<h2>Kapan sebaiknya memilih plastik HD?</h2>
-<ul>
-  <li>Barang yang dibawa cukup berat, misalnya belanjaan minimarket atau bahan bangunan ringan.</li>
-  <li>Anda butuh kantong dalam jumlah besar dengan biaya per lembar yang efisien.</li>
-  <li>Kantong akan dicetak logo sebagai media promosi berjalan.</li>
-</ul>
-
-<h2>Kapan sebaiknya memilih plastik PP?</h2>
-<ul>
-  <li>Produk perlu terlihat jelas dan menarik, seperti roti, kue, atau pakaian.</li>
-  <li>Kemasan bersentuhan langsung dengan makanan (pilih PP <em>food grade</em>).</li>
-  <li>Kemasan perlu di-seal rapat agar produk tetap higienis.</li>
-</ul>
+<h2>Kapan memakai keduanya sekaligus?</h2>
+<p>Alur yang umum dipakai laundry: pakaian disetrika dan dilipat, dibungkus Plastik PP Kantong agar rapi dan terlindung dari debu, lalu dimasukkan ke Plastik HD Jinjing agar mudah dibawa pelanggan. Hasilnya cucian tampak profesional dan aman sampai di rumah.</p>
 
 <h2>Kesimpulan</h2>
-<p>Tidak ada bahan yang paling baik untuk semua kebutuhan. Pilih <strong>HD</strong> untuk kekuatan dan efisiensi biaya, pilih <strong>PP</strong> untuk tampilan bening dan kemasan makanan. Jika masih ragu, tim LIMA PLASTIK siap membantu merekomendasikan bahan, ukuran, dan ketebalan yang paling sesuai.</p>
+<p>Pilih <strong>PP</strong> untuk tampilan cucian yang bening dan rapi, pilih <strong>HD</strong> untuk kantong yang kuat dijinjing. Jika masih ragu, tim LIMA PLASTIK siap membantu memilih produk dan ukuran yang paling sesuai dengan usaha laundry Anda.</p>
 `,
     faq: [
-      { q: 'Apakah plastik HD aman untuk makanan?', a: 'Plastik HD dengan bahan murni (virgin) umumnya aman untuk makanan kering seperti beras, gula, dan tepung. Untuk makanan panas atau berminyak, gunakan kemasan yang memang dinyatakan food grade.' },
-      { q: 'Mana yang lebih kuat, plastik HD atau PP?', a: 'Untuk menahan beban, plastik HD lebih kuat dan tidak mudah sobek. Plastik PP lebih kaku dan unggul di tampilan bening serta ketahanan panas.' },
-      { q: 'Bagaimana cara membedakan plastik HD dan PP secara langsung?', a: 'Plastik HD terlihat doff dan berbunyi kresek saat diremas, sedangkan plastik PP bening jernih, mengkilap, dan terasa licin.' },
+      { q: 'Plastik apa yang dipakai untuk membungkus pakaian laundry?', a: 'Umumnya plastik PP bening, karena jernih, kaku, dan membuat pakaian terlipat terlihat bersih dan rapi. Di LIMA PLASTIK produk ini bernama Plastik PP Kantong.' },
+      { q: 'Plastik apa yang kuat untuk kantong jinjing laundry?', a: 'Plastik HD, karena kuat menahan beban walau tipis dan tidak mudah sobek. Di LIMA PLASTIK tersedia Plastik HD Jinjing 3 Jari dengan pegangan 3 lubang jari.' },
+      { q: 'Apakah laundry perlu memakai plastik PP dan HD sekaligus?', a: 'Tidak wajib, tetapi banyak laundry memakai keduanya: PP untuk membungkus cucian terlipat dan HD sebagai kantong jinjing agar cucian mudah dibawa pulang.' },
     ],
   },
   {
     slug: 'cara-memilih-ukuran-dan-ketebalan-plastik',
-    title: 'Cara Memilih Ukuran dan Ketebalan (Mikron) Kantong Plastik',
+    title: 'Cara Memilih Ukuran Plastik Laundry Sesuai Berat Cucian',
     description:
-      'Panduan praktis memilih ukuran dan ketebalan kantong plastik HD maupun PP berdasarkan jenis produk, berat barang, dan anggaran usaha.',
+      'Panduan memilih ukuran Plastik HD Jinjing 3 Jari dan Plastik PP Kantong berdasarkan berat cucian, dari laundry 1 kg sampai bed cover.',
     category: 'Tips Usaha',
     date: '2026-09-18',
-    keywords: ['ukuran kantong plastik', 'ketebalan plastik mikron', 'cara memilih plastik kemasan'],
+    updated: '2026-12-02',
+    keywords: ['ukuran plastik laundry', 'plastik laundry 5 kg', 'plastik bed cover', 'isi plastik per kg'],
     summary:
-      'Tentukan ukuran kantong dengan mengukur produk lalu menambahkan ruang 3–5 cm di setiap sisi. Ketebalan dipilih berdasarkan berat isi: semakin berat barang, semakin tebal mikron yang dibutuhkan. Mintalah sampel sebelum produksi massal.',
+      'Pilih ukuran plastik laundry berdasarkan berat cucian. Untuk HD Jinjing 3 Jari, ukuran 50x30 cocok untuk cucian 1–2 kg, 72x45 untuk 4–5 kg, 82x50 untuk 5–8 kg, dan 100x60 untuk bed cover. Plastik PP Kantong tersedia dari 30x50 sampai 60x100 cm.',
     body: `
-<h2>Memahami satuan ukuran kantong plastik</h2>
-<p>Ukuran kantong plastik biasanya ditulis <strong>lebar × tinggi</strong> dalam sentimeter, misalnya 24 × 40 cm. Untuk kantong dengan lipatan samping (<em>gusset</em>), ukuran lipatan juga dicantumkan karena menambah kapasitas.</p>
+<h2>Kenapa ukuran plastik laundry penting?</h2>
+<p>Plastik yang terlalu kecil membuat cucian sulit dimasukkan dan mudah sobek. Plastik yang terlalu besar boros biaya dan terlihat kurang rapi. Dengan memilih ukuran sesuai berat cucian, kemasan lebih rapi dan biaya plastik lebih terkendali.</p>
 
-<h2>Apa itu mikron?</h2>
-<p>Mikron (µm) adalah satuan ketebalan lembar plastik. 1 mikron = 0,001 mm. Semakin besar angka mikron, semakin tebal dan kuat plastiknya, tetapi biaya bahan juga semakin tinggi.</p>
-
-<h2>Langkah memilih ukuran yang tepat</h2>
-<ol>
-  <li><strong>Ukur produk terbesar</strong> yang akan dikemas: panjang, lebar, dan tinggi.</li>
-  <li><strong>Tambahkan ruang</strong> 3–5 cm di setiap sisi agar produk mudah dimasukkan.</li>
-  <li><strong>Pertimbangkan pegangan</strong>: kantong kresek dan plong butuh tinggi ekstra untuk area pegangan.</li>
-  <li><strong>Minta sampel</strong> dan uji langsung dengan produk Anda.</li>
-</ol>
-
-<h2>Panduan umum ketebalan</h2>
+<h2>Panduan ukuran Plastik HD Jinjing 3 Jari</h2>
 <div class="table-wrap">
 <table>
-  <thead><tr><th>Kebutuhan</th><th>Saran ketebalan</th></tr></thead>
+  <thead><tr><th>Ukuran</th><th>Isi 1 kg</th><th>Cocok untuk</th></tr></thead>
   <tbody>
-    <tr><td>Kemasan ringan (aksesoris, kue kecil)</td><td>Tipis</td></tr>
-    <tr><td>Belanja harian, pakaian, roti</td><td>Sedang</td></tr>
-    <tr><td>Barang berat, beras, bahan bangunan ringan</td><td>Tebal</td></tr>
+    <tr><td>50 x 30/22 x 0,0370</td><td>100 lembar</td><td>Laundry 1–2 kg</td></tr>
+    <tr><td>57 x 35/26 x 0,0410</td><td>65 lembar</td><td>Laundry 2–3 kg</td></tr>
+    <tr><td>67 x 40/26 x 0,0475</td><td>41 lembar</td><td>Laundry 3–4 kg</td></tr>
+    <tr><td>72 x 45/26 x 0,0475</td><td>31 lembar</td><td>Laundry 4–5 kg</td></tr>
+    <tr><td>82 x 50/36 x 0,0550</td><td>24 lembar</td><td>Laundry 5–8 kg</td></tr>
+    <tr><td>100 x 60/42 x 0,0550</td><td>16 lembar</td><td>Bed cover</td></tr>
   </tbody>
 </table>
 </div>
-<p>Angka mikron yang tepat sangat bergantung pada bahan (HD atau PP) dan bentuk kantong. Tim kami akan memberikan rekomendasi spesifik sesuai produk Anda.</p>
 
-<h2>Kesalahan yang sering terjadi</h2>
-<ul>
-  <li>Memilih plastik terlalu tipis demi hemat, akhirnya sering sobek dan merusak citra brand.</li>
-  <li>Memilih ukuran pas-pasan sehingga produk sulit dimasukkan.</li>
-  <li>Tidak menguji sampel sebelum memesan dalam jumlah besar.</li>
-</ul>
+<h2>Panduan ukuran Plastik PP Kantong</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Ukuran (cm x mikron)</th><th>Isi 1 kg</th></tr></thead>
+  <tbody>
+    <tr><td>30 x 50 x 03</td><td>123 pcs</td></tr>
+    <tr><td>35 x 55 x 03</td><td>96 pcs</td></tr>
+    <tr><td>40 x 60 x 03</td><td>77 pcs</td></tr>
+    <tr><td>45 x 65 x 03</td><td>63 pcs</td></tr>
+    <tr><td>50 x 75 x 03</td><td>49 pcs</td></tr>
+    <tr><td>60 x 100 x 03</td><td>31 pcs</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Plastik PP Kantong dijual per pak, 1 pak = 1 kg.</p>
+
+<h2>Langkah memilih ukuran</h2>
+<ol>
+  <li><strong>Catat berat cucian rata-rata</strong> pelanggan Anda per transaksi.</li>
+  <li><strong>Pilih ukuran HD Jinjing</strong> sesuai kolom "Cocok untuk" pada tabel di atas.</li>
+  <li><strong>Pilih ukuran PP Kantong</strong> yang sedikit lebih besar dari tumpukan pakaian terlipat.</li>
+  <li><strong>Sediakan 2–3 ukuran</strong> yang paling sering dipakai agar stok efisien.</li>
+</ol>
+
+<h2>Menghitung kebutuhan stok</h2>
+<p>Gunakan kolom "Isi 1 kg". Contoh: jika dalam sebulan Anda melayani sekitar 300 transaksi cucian 4–5 kg, kebutuhan HD Jinjing ukuran 72x45 kurang lebih 300 lembar, atau sekitar 10 kg (31 lembar per kg).</p>
 `,
     faq: [
-      { q: 'Berapa ketebalan plastik yang ideal untuk kantong belanja?', a: 'Untuk belanja harian, ketebalan sedang sudah cukup. Jika barang yang dibawa berat, pilih plastik HD yang lebih tebal agar tidak sobek.' },
-      { q: 'Apakah bisa memesan ukuran plastik custom?', a: 'Bisa. LIMA PLASTIK melayani ukuran dan ketebalan custom sesuai kebutuhan produk Anda.' },
-      { q: 'Apakah bisa meminta sampel terlebih dahulu?', a: 'Bisa. Kami menyarankan menguji sampel sebelum produksi massal agar ukuran dan ketebalan benar-benar sesuai.' },
+      { q: 'Ukuran plastik laundry untuk cucian 5 kg berapa?', a: 'Untuk Plastik HD Jinjing 3 Jari, gunakan ukuran 72 x 45/26 (laundry 4–5 kg) atau 82 x 50/36 (laundry 5–8 kg) bila cucian lebih banyak.' },
+      { q: 'Plastik ukuran berapa untuk bed cover?', a: 'Gunakan Plastik HD Jinjing 3 Jari ukuran 100 x 60/42 x 0,0550, yang berisi sekitar 16 lembar per kg.' },
+      { q: 'Berapa isi plastik PP Kantong per kg?', a: 'Tergantung ukuran: mulai 123 pcs per kg untuk ukuran 30x50 hingga 31 pcs per kg untuk ukuran 60x100. Satu pak berisi 1 kg.' },
     ],
   },
   {
     slug: 'panduan-pesan-plastik-sablon-jabodetabek',
-    title: 'Panduan Pesan Plastik Sablon Custom Logo di Jabodetabek',
+    title: 'Panduan Pesan Plastik Laundry Sablon di Jabodetabek',
     description:
-      'Langkah lengkap memesan kantong plastik sablon logo di Jakarta, Bogor, Depok, Tangerang, dan Bekasi, mulai dari desain, sampel, produksi, hingga pengiriman.',
+      'Langkah memesan plastik laundry PP Kantong dan HD Jinjing 3 Jari, polos atau sablon motif laundry, dengan pengiriman ke Jakarta, Bogor, Depok, Tangerang, dan Bekasi.',
     category: 'Panduan Order',
     date: '2026-10-05',
-    keywords: ['plastik sablon jabodetabek', 'cetak kantong plastik logo', 'pabrik plastik tangerang', 'plastik custom jakarta'],
+    updated: '2026-12-02',
+    keywords: ['plastik laundry jabodetabek', 'plastik laundry sablon', 'beli plastik laundry', 'plastik laundry per kg'],
     summary:
-      'Untuk memesan plastik sablon, siapkan logo, tentukan bahan (HD/PP), ukuran, warna, dan jumlah. Setelah penawaran disetujui, produsen membuat mock-up desain, lalu produksi dan mengirim pesanan ke alamat Anda di Jabodetabek.',
+      'Untuk memesan plastik laundry, tentukan produk (PP Kantong atau HD Jinjing 3 Jari), ukuran, pilihan polos atau sablon motif laundry, dan jumlah dalam kg. Kirim detailnya lewat WhatsApp, konfirmasi harga, lalu pesanan dikirim ke alamat Anda di Jabodetabek.',
     body: `
-<h2>Mengapa kantong plastik sablon penting untuk brand?</h2>
-<p>Kantong yang dicetak logo bekerja seperti <strong>iklan berjalan</strong>. Setiap pelanggan yang membawa belanjaan dari toko Anda ikut memperkenalkan brand Anda ke orang lain di jalan, di kantor, hingga di rumah.</p>
+<h2>Kenapa plastik laundry bersablon membantu usaha?</h2>
+<p>Kantong bersablon motif laundry membuat cucian terlihat lebih profesional dibanding plastik polos. Setiap pelanggan yang menenteng kantong laundry Anda juga ikut memperkenalkan usaha Anda kepada orang lain.</p>
 
-<h2>5 langkah memesan plastik sablon</h2>
+<h2>5 langkah memesan plastik laundry</h2>
 <ol>
-  <li><strong>Siapkan desain atau logo</strong>: format vektor (AI, CDR, PDF, SVG) paling ideal. Jika belum punya, tim kami bisa membantu merapikan desain.</li>
-  <li><strong>Tentukan spesifikasi</strong>: bahan HD atau PP, ukuran, ketebalan, warna plastik, dan jumlah warna sablon.</li>
-  <li><strong>Terima penawaran</strong>: harga dihitung berdasarkan spesifikasi dan jumlah pesanan.</li>
-  <li><strong>Setujui mock-up</strong>: Anda akan menerima gambaran desain pada kantong sebelum produksi.</li>
-  <li><strong>Produksi & pengiriman</strong>: pesanan diproduksi dan dikirim ke lokasi Anda.</li>
+  <li><strong>Pilih produk</strong>: Plastik PP Kantong untuk membungkus cucian, Plastik HD Jinjing 3 Jari untuk kantong bawa pulang.</li>
+  <li><strong>Tentukan ukuran</strong>: sesuaikan dengan berat cucian rata-rata (lihat tabel ukuran di halaman produk).</li>
+  <li><strong>Pilih polos atau sablon</strong>: tersedia polos dan sablon motif laundry. Sablon dengan logo usaha bisa dikonsultasikan.</li>
+  <li><strong>Tentukan jumlah</strong>: plastik dijual per kg, jadi hitung kebutuhan dari kolom isi per kg.</li>
+  <li><strong>Kirim via WhatsApp &amp; konfirmasi</strong>: setelah harga dan jumlah disepakati, pesanan disiapkan dan dikirim.</li>
 </ol>
 
-<h2>Keuntungan memilih produsen di Jabodetabek</h2>
+<h2>Keuntungan memesan di wilayah Jabodetabek</h2>
 <ul>
-  <li><strong>Pengiriman lebih cepat</strong> dan biaya ongkir lebih hemat ke Jakarta, Bogor, Depok, Tangerang, dan Bekasi.</li>
-  <li><strong>Komunikasi mudah</strong>: konsultasi dan revisi desain bisa lebih responsif.</li>
-  <li><strong>Repeat order praktis</strong> karena stok bisa dipesan ulang dengan cepat.</li>
+  <li><strong>Pengiriman lebih cepat</strong> dan ongkir lebih hemat ke Jakarta, Bogor, Depok, Tangerang, dan Bekasi.</li>
+  <li><strong>Repeat order praktis</strong> sehingga stok plastik laundry tidak sampai kosong.</li>
+  <li><strong>Komunikasi mudah</strong> untuk konsultasi ukuran dan jenis plastik.</li>
 </ul>
 
-<h2>Tips agar hasil sablon maksimal</h2>
+<h2>Tips agar stok plastik laundry tidak kehabisan</h2>
 <ul>
-  <li>Gunakan warna kontras antara logo dan warna plastik.</li>
-  <li>Batasi jumlah warna sablon agar biaya lebih efisien.</li>
-  <li>Hindari detail terlalu kecil yang sulit tercetak di permukaan plastik.</li>
+  <li>Catat pemakaian plastik per minggu untuk tiap ukuran.</li>
+  <li>Pesan ulang saat stok tersisa sekitar 1–2 minggu pemakaian.</li>
+  <li>Fokus pada 2–3 ukuran yang paling sering dipakai.</li>
 </ul>
 `,
     faq: [
       { q: 'Apakah LIMA PLASTIK melayani pengiriman ke seluruh Jabodetabek?', a: 'Ya, kami melayani pengiriman ke Jakarta, Bogor, Depok, Tangerang, dan Bekasi.' },
-      { q: 'Format file logo apa yang dibutuhkan untuk sablon?', a: 'Format vektor seperti AI, CDR, PDF, atau SVG paling ideal. File PNG resolusi tinggi juga bisa kami bantu olah.' },
-      { q: 'Berapa minimal order plastik sablon?', a: 'Minimal order tergantung bahan, ukuran, dan jumlah warna sablon. Hubungi kami melalui WhatsApp untuk mendapatkan informasi minimal order terbaru.' },
+      { q: 'Apakah plastik laundry bisa disablon logo usaha sendiri?', a: 'Produk kami tersedia polos dan sablon motif laundry. Untuk sablon dengan logo usaha Anda, silakan konsultasikan dengan tim kami melalui WhatsApp.' },
+      { q: 'Plastik laundry dijual per apa?', a: 'Plastik laundry kami dijual per kg. Plastik PP Kantong dikemas per pak, 1 pak = 1 kg.' },
     ],
   },
   {
-    slug: 'plastik-pp-food-grade-untuk-kemasan-makanan',
-    title: 'Plastik PP Food Grade untuk Kemasan Makanan: Yang Perlu Diketahui',
+    slug: 'tips-packing-cucian-laundry-rapi',
+    title: 'Tips Packing Cucian Laundry agar Rapi dan Pelanggan Puas',
     description:
-      'Kenali plastik PP food grade, kelebihannya untuk kemasan roti, kue, dan snack, serta tips menyimpan dan menggunakan kemasan plastik makanan dengan aman.',
-    category: 'Kemasan Makanan',
+      'Cara packing cucian laundry yang rapi dan profesional memakai Plastik PP Kantong dan Plastik HD Jinjing 3 Jari, dari melipat sampai menyerahkan ke pelanggan.',
+    category: 'Tips Laundry',
     date: '2026-10-21',
-    keywords: ['plastik PP food grade', 'plastik kemasan makanan', 'plastik roti bening', 'plastik kue'],
+    updated: '2026-12-02',
+    keywords: ['packing cucian laundry', 'cara packing laundry rapi', 'plastik pembungkus laundry', 'plastik PP laundry'],
     summary:
-      'Plastik PP food grade adalah plastik polypropylene yang dibuat dari bahan yang layak bersentuhan dengan makanan. Kelebihannya: bening, lebih tahan panas dibanding PE, dan mudah di-seal sehingga cocok untuk roti, kue, dan snack.',
+      'Packing laundry yang rapi dimulai dari melipat pakaian dengan ukuran seragam, membungkusnya dengan Plastik PP Kantong yang ukurannya pas, menutup rapat, lalu memasukkannya ke Plastik HD Jinjing 3 Jari sesuai berat cucian agar mudah dibawa pulang.',
     body: `
-<h2>Apa arti food grade?</h2>
-<p><strong>Food grade</strong> berarti bahan kemasan dibuat dari material yang layak dan aman untuk bersentuhan langsung dengan makanan. Untuk plastik, biasanya ditandai dengan penggunaan bahan baku murni (<em>virgin</em>) dan tanpa campuran bahan daur ulang yang tidak terkontrol.</p>
+<h2>Kenapa packing memengaruhi kepuasan pelanggan?</h2>
+<p>Pelanggan menilai hasil laundry dari apa yang pertama kali mereka lihat. Cucian yang terlipat rapi dan terbungkus bening terlihat lebih bersih, wangi, dan profesional, sehingga pelanggan lebih mungkin kembali.</p>
 
-<h2>Kenapa PP populer untuk kemasan makanan?</h2>
-<ul>
-  <li><strong>Bening dan mengkilap</strong>: makanan terlihat lebih menggugah selera.</li>
-  <li><strong>Lebih tahan panas</strong> dibanding plastik PE.</li>
-  <li><strong>Mudah di-seal</strong> sehingga kemasan rapat dan higienis.</li>
-  <li><strong>Kaku dan rapi</strong>: cocok untuk display di etalase.</li>
-</ul>
-
-<h2>Contoh penggunaan plastik PP untuk usaha kuliner</h2>
-<ul>
-  <li>Kemasan roti tawar, roti manis, dan donat</li>
-  <li>Kemasan kue kering, snack, dan keripik</li>
-  <li>Plastik es, minuman, dan makanan siap saji</li>
-  <li>Kemasan hampers dan parsel makanan</li>
-</ul>
-
-<h2>Tips aman menggunakan kemasan plastik makanan</h2>
+<h2>Langkah packing cucian laundry</h2>
 <ol>
-  <li>Pastikan kemasan berasal dari produsen yang jelas dan menggunakan bahan food grade.</li>
-  <li>Hindari memanaskan makanan langsung di dalam plastik kecuali kemasan memang dirancang untuk itu.</li>
-  <li>Simpan stok plastik di tempat kering, bersih, dan terhindar dari sinar matahari langsung.</li>
+  <li><strong>Pastikan pakaian benar-benar kering</strong> agar tidak lembap dan berbau di dalam plastik.</li>
+  <li><strong>Lipat dengan ukuran seragam</strong>, susun pakaian besar di bawah dan kecil di atas.</li>
+  <li><strong>Bungkus dengan Plastik PP Kantong</strong> yang ukurannya sedikit lebih besar dari tumpukan lipatan.</li>
+  <li><strong>Tutup rapat</strong>, misalnya dengan seal panas, agar terlindung dari debu.</li>
+  <li><strong>Masukkan ke Plastik HD Jinjing 3 Jari</strong> sesuai berat cucian agar mudah ditenteng.</li>
+  <li><strong>Tempel nota atau label nama</strong> di bagian luar agar tidak tertukar.</li>
 </ol>
+
+<h2>Kesalahan packing yang sering terjadi</h2>
+<ul>
+  <li>Memakai plastik terlalu kecil sehingga lipatan rusak atau plastik sobek.</li>
+  <li>Membungkus pakaian yang masih lembap.</li>
+  <li>Kantong jinjing terlalu tipis untuk cucian berat, akhirnya putus di jalan.</li>
+</ul>
+
+<h2>Pilih produk yang tepat</h2>
+<p>Gunakan <a href="/produk#pp-kantong">Plastik PP Kantong</a> untuk membungkus cucian terlipat dan <a href="/produk#hd-jinjing-3-jari">Plastik HD Jinjing 3 Jari</a> sebagai kantong bawa pulang. Lihat tabel ukurannya di halaman produk.</p>
 `,
     faq: [
-      { q: 'Apakah plastik PP aman untuk makanan panas?', a: 'Plastik PP lebih tahan panas dibanding plastik PE, namun tetap gunakan sesuai peruntukan dan hindari memanaskan makanan langsung di dalam plastik kecuali kemasan dirancang untuk itu.' },
-      { q: 'Apa perbedaan plastik PP dan OPP?', a: 'OPP (Oriented Polypropylene) adalah PP yang diregangkan sehingga lebih jernih dan kaku. Keduanya sama-sama turunan polypropylene dengan karakter tampilan bening.' },
-      { q: 'Apakah LIMA PLASTIK menyediakan plastik PP food grade?', a: 'Ya, kami menyediakan plastik PP untuk kemasan makanan. Hubungi kami untuk konsultasi spesifikasi yang sesuai produk Anda.' },
+      { q: 'Plastik apa yang bagus untuk packing laundry?', a: 'Plastik PP bening untuk membungkus pakaian terlipat agar rapi, dan plastik HD sebagai kantong jinjing yang kuat untuk dibawa pulang.' },
+      { q: 'Bagaimana agar cucian laundry tidak bau setelah dibungkus plastik?', a: 'Pastikan pakaian benar-benar kering sebelum dilipat dan dibungkus, lalu tutup plastik dengan rapat.' },
+      { q: 'Berapa ukuran plastik PP untuk membungkus cucian?', a: 'Pilih ukuran sedikit lebih besar dari tumpukan pakaian terlipat. Plastik PP Kantong tersedia dari 30x50 cm sampai 60x100 cm.' },
     ],
   },
   {
     slug: 'tips-hemat-biaya-packaging-plastik-umkm',
-    title: '7 Tips Hemat Biaya Packaging Plastik untuk UMKM',
+    title: '7 Tips Hemat Biaya Plastik untuk Usaha Laundry',
     description:
-      'Cara menekan biaya kemasan plastik tanpa mengorbankan kualitas: dari memilih bahan, ukuran standar, jumlah warna sablon, hingga strategi pemesanan.',
+      'Cara menekan biaya plastik laundry tanpa mengurangi kualitas: pilih ukuran yang pas, hitung kebutuhan per kg, fokus pada ukuran favorit, dan rencanakan stok.',
     category: 'Tips Usaha',
     date: '2026-11-01',
-    keywords: ['hemat biaya packaging', 'plastik UMKM', 'harga kantong plastik grosir', 'kemasan murah'],
+    updated: '2026-12-02',
+    keywords: ['hemat biaya plastik laundry', 'plastik laundry murah', 'harga plastik laundry per kg', 'modal usaha laundry'],
     summary:
-      'Biaya packaging plastik bisa ditekan dengan memilih bahan sesuai fungsi, memakai ukuran standar, membatasi warna sablon, memesan dalam jumlah yang lebih besar, dan membeli langsung dari produsen.',
+      'Biaya plastik laundry bisa ditekan dengan memilih ukuran sesuai berat cucian, menghitung kebutuhan dari isi per kg, fokus pada 2–3 ukuran yang paling sering dipakai, membeli dalam jumlah yang pas, dan merencanakan stok agar tidak membeli mendadak.',
     body: `
-<h2>Kenapa biaya packaging perlu dikelola?</h2>
-<p>Bagi UMKM, kemasan bisa menjadi porsi biaya yang cukup besar. Dengan strategi yang tepat, Anda bisa menghemat tanpa membuat kemasan terlihat murahan.</p>
+<h2>Kenapa biaya plastik perlu diperhatikan?</h2>
+<p>Plastik dipakai di hampir setiap transaksi laundry. Selisih kecil per lembar bisa menjadi besar dalam sebulan, jadi pengelolaan yang tepat berpengaruh langsung pada keuntungan usaha.</p>
 
-<h2>7 tips hemat biaya packaging plastik</h2>
+<h2>7 tips hemat biaya plastik laundry</h2>
 <ol>
-  <li><strong>Pilih bahan sesuai fungsi.</strong> Gunakan HD untuk kantong pembawa dan PP hanya jika produk perlu terlihat bening.</li>
-  <li><strong>Gunakan ukuran standar.</strong> Ukuran yang umum diproduksi cenderung lebih efisien.</li>
-  <li><strong>Tentukan ketebalan yang pas.</strong> Terlalu tebal boros, terlalu tipis berisiko sobek.</li>
-  <li><strong>Batasi warna sablon.</strong> Logo 1–2 warna sering kali sudah cukup kuat secara visual.</li>
-  <li><strong>Pesan dalam jumlah lebih besar.</strong> Harga per lembar biasanya turun seiring jumlah pesanan.</li>
-  <li><strong>Beli langsung dari produsen.</strong> Rantai distribusi lebih pendek, harga lebih kompetitif.</li>
-  <li><strong>Rencanakan stok.</strong> Pesan sebelum stok habis agar tidak terburu-buru membeli dengan harga eceran.</li>
+  <li><strong>Pilih ukuran sesuai berat cucian.</strong> Jangan memakai plastik bed cover untuk cucian 2 kg.</li>
+  <li><strong>Hitung kebutuhan dari isi per kg.</strong> Contoh: HD Jinjing 50x30 berisi sekitar 100 lembar per kg.</li>
+  <li><strong>Fokus pada 2–3 ukuran favorit.</strong> Stok lebih ringkas dan tidak ada ukuran yang menumpuk.</li>
+  <li><strong>Gunakan PP dan HD sesuai fungsinya.</strong> PP untuk membungkus, HD untuk dijinjing.</li>
+  <li><strong>Pertimbangkan polos untuk cucian harian</strong> dan sablon untuk pelanggan tetap atau layanan premium.</li>
+  <li><strong>Beli dalam jumlah yang pas.</strong> Harga per kg biasanya lebih efisien untuk pembelian lebih banyak.</li>
+  <li><strong>Rencanakan stok.</strong> Pesan ulang sebelum habis agar tidak membeli eceran dengan harga lebih mahal.</li>
 </ol>
 
 <h2>Hemat bukan berarti murahan</h2>
-<p>Kemasan yang kuat dan rapi meningkatkan kepercayaan pelanggan. Fokus pada efisiensi, bukan sekadar harga termurah.</p>
+<p>Plastik yang terlalu tipis atau ukuran yang tidak pas justru merugikan karena mudah sobek dan membuat pelanggan kecewa. Fokuslah pada ukuran dan jenis yang tepat, bukan sekadar harga termurah. <a href="/kontak">Hubungi kami</a> untuk rekomendasi ukuran sesuai usaha laundry Anda.</p>
 `,
     faq: [
-      { q: 'Apakah membeli langsung dari pabrik plastik lebih murah?', a: 'Umumnya ya, karena rantai distribusi lebih pendek. Anda juga bisa mendapatkan ukuran dan sablon sesuai kebutuhan.' },
-      { q: 'Berapa jumlah warna sablon yang paling efisien?', a: 'Sablon 1–2 warna biasanya paling efisien dari sisi biaya dan tetap menonjolkan logo dengan baik.' },
+      { q: 'Bagaimana cara menghemat biaya plastik laundry?', a: 'Pilih ukuran sesuai berat cucian, hitung kebutuhan dari isi per kg, fokus pada 2–3 ukuran favorit, dan rencanakan stok agar tidak membeli mendadak.' },
+      { q: 'Lebih hemat plastik polos atau sablon?', a: 'Plastik polos umumnya lebih ekonomis untuk cucian harian, sedangkan plastik sablon motif laundry membuat tampilan lebih profesional.' },
     ],
   },
 ];
 
-// Estimasi waktu baca (200 kata/menit)
+// Slug lama yang dialihkan (301) ke artikel pengganti
+const redirects = {
+  'plastik-pp-food-grade-untuk-kemasan-makanan': 'tips-packing-cucian-laundry-rapi',
+};
+
 const slugify = (s) => s.toLowerCase().replace(/<[^>]+>/g, '').replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 
 articles.forEach((a) => {
@@ -241,6 +247,7 @@ articles.forEach((a) => {
     a.toc.push({ id, text: text.replace(/<[^>]+>/g, '') });
     return `<h2 id="${id}">${text}</h2>`;
   });
+  // Estimasi waktu baca (200 kata/menit)
   const words = a.body.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
   a.readMinutes = Math.max(2, Math.round(words / 200));
 });
@@ -248,3 +255,4 @@ articles.forEach((a) => {
 articles.sort((a, b) => b.date.localeCompare(a.date));
 
 module.exports = articles;
+module.exports.redirects = redirects;

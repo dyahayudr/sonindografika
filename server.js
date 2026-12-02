@@ -147,7 +147,7 @@ const orgSchema = {
   '@context': 'https://schema.org',
   '@type': ['Organization', 'LocalBusiness'],
   name: site.name,
-  description: 'Produsen kantong plastik HD dan PP, polos maupun sablon custom, untuk area Jabodetabek.',
+  description: 'Penyedia plastik laundry PP Kantong dan HD Jinjing 3 Jari, polos maupun sablon motif laundry, untuk usaha laundry di Jabodetabek.',
   slogan: site.tagline,
   url: site.url,
   logo: site.url + '/img/logo-icon.png',
@@ -178,9 +178,9 @@ const orgSchema = {
 
 app.get('/', (req, res) => {
   res.render('home', {
-    title: 'LIMA PLASTIK – Produsen Plastik HD & PP Jabodetabek',
+    title: 'LIMA PLASTIK – Plastik Laundry PP Kantong & HD Jinjing Jabodetabek',
     description:
-      'LIMA PLASTIK memproduksi kantong plastik HD dan PP, polos maupun sablon logo custom. Melayani Jakarta, Bogor, Depok, Tangerang, dan Bekasi.',
+      'Plastik laundry murah: PP Kantong untuk membungkus cucian dan HD Jinjing 3 Jari untuk dibawa pulang. Polos & sablon, dijual per kg. Melayani Jabodetabek.',
     products,
     materials,
     articles: articles.slice(0, 3),
@@ -192,16 +192,16 @@ app.get('/tentang', (req, res) => {
   res.render('tentang', {
     title: 'Tentang Kami – LIMA PLASTIK',
     description:
-      'Kenali LIMA PLASTIK, produsen plastik HD dan PP untuk kebutuhan kemasan usaha di Jabodetabek. Kualitas terjaga, harga pabrik, dan pengiriman cepat.',
+      'Kenali LIMA PLASTIK, penyedia plastik laundry PP Kantong dan HD Jinjing 3 Jari untuk usaha laundry di Jabodetabek. Kualitas terjaga, harga ramah, pengiriman cepat.',
     schemas: [orgSchema],
   });
 });
 
 app.get('/produk', (req, res) => {
   res.render('produk', {
-    title: 'Produk Plastik HD & PP – LIMA PLASTIK',
+    title: 'Plastik Laundry PP Kantong & HD Jinjing 3 Jari – LIMA PLASTIK',
     description:
-      'Katalog kantong plastik HD (kresek, plong, roll) dan plastik PP (bening, seal) serta sablon custom. Lihat kelebihan dan kegunaan tiap bahan.',
+      'Ukuran dan isi per kg Plastik PP Kantong (30x50 s/d 60x100) dan Plastik HD Jinjing 3 Jari (laundry 1–8 kg & bed cover). Polos & sablon motif laundry.',
     products,
     materials,
     schemas: [
@@ -228,9 +228,9 @@ app.get('/produk', (req, res) => {
 
 app.get('/artikel', (req, res) => {
   res.render('artikel', {
-    title: 'Artikel & Panduan Plastik Kemasan – LIMA PLASTIK',
+    title: 'Artikel & Panduan Plastik Laundry – LIMA PLASTIK',
     description:
-      'Panduan seputar plastik HD dan PP, ukuran & ketebalan, plastik sablon, hingga tips hemat packaging untuk UMKM di Jabodetabek.',
+      'Panduan plastik laundry: perbedaan PP dan HD, memilih ukuran sesuai berat cucian, tips packing rapi, pesan plastik sablon, dan tips hemat biaya.',
     articles,
     schemas: [
       {
@@ -250,6 +250,8 @@ app.get('/artikel', (req, res) => {
 });
 
 app.get('/artikel/:slug', (req, res, next) => {
+  const moved = articles.redirects && articles.redirects[req.params.slug];
+  if (moved) return res.redirect(301, '/artikel/' + moved); // artikel lama yang diganti topiknya
   const article = articles.find((a) => a.slug === req.params.slug);
   if (!article) return next();
   const related = articles.filter((a) => a.slug !== article.slug).slice(0, 3);
@@ -269,7 +271,7 @@ app.get('/artikel/:slug', (req, res, next) => {
         abstract: article.summary,
         keywords: article.keywords.join(', '),
         datePublished: article.date,
-        dateModified: article.date,
+        dateModified: article.updated || article.date,
         inLanguage: 'id-ID',
         mainEntityOfPage: url,
         author: { '@type': 'Organization', name: site.name, url: site.url },
@@ -301,7 +303,7 @@ app.get('/kontak', (req, res) => {
   res.render('kontak', {
     title: 'Kontak – LIMA PLASTIK',
     description:
-      'Hubungi LIMA PLASTIK via WhatsApp, telepon, email, atau kunjungi alamat kami. Melayani pesanan plastik HD & PP se-Jabodetabek.',
+      'Hubungi LIMA PLASTIK via WhatsApp, telepon, atau email untuk pesan plastik laundry PP Kantong dan HD Jinjing 3 Jari. Melayani Jabodetabek.',
     schemas: [orgSchema],
   });
 });
@@ -315,7 +317,7 @@ app.get('/sitemap.xml', (req, res) => {
   const today = new Date().toISOString().slice(0, 10);
   const urls = [
     ...nav.map((n) => ({ loc: site.url + (n.href === '/' ? '' : n.href), lastmod: today })),
-    ...articles.map((a) => ({ loc: `${site.url}/artikel/${a.slug}`, lastmod: a.date })),
+    ...articles.map((a) => ({ loc: `${site.url}/artikel/${a.slug}`, lastmod: a.updated || a.date })),
   ];
   res.type('application/xml').send(
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
@@ -329,7 +331,7 @@ app.get('/llms.txt', (req, res) => {
   const lines = [
     `# ${site.name}`,
     '',
-    `> ${site.name} adalah produsen kantong plastik bahan HD (HDPE) dan PP (polypropylene), polos maupun sablon logo custom, dengan fokus area layanan Jabodetabek (${site.areas.join(', ')}).`,
+    `> ${site.name} adalah penyedia plastik laundry: Plastik PP Kantong (membungkus cucian terlipat) dan Plastik HD Jinjing 3 Jari (kantong jinjing), polos maupun sablon motif laundry, dijual per kg, dengan fokus area layanan Jabodetabek (${site.areas.join(', ')}).`,
     '',
     `- Alamat: ${site.fullAddress}`,
     `- WhatsApp: ${site.whatsappDisplay}`,
