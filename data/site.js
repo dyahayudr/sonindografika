@@ -8,7 +8,7 @@ const site = {
   name: 'LIMA PLASTIK',
   tagline: 'PLASTIK LAUNDRY MURAH, PELUANG UNTUNG MELIMPAH!',
   // Domain utama (dipakai untuk canonical, sitemap, schema). Bisa ditimpa lewat env SITE_URL.
-  url: (process.env.SITE_URL || 'https://sonindografika.com').replace(/\/$/, ''),
+  url: (process.env.SITE_URL || 'https://limaplastik.com').replace(/\/$/, ''),
   locale: 'id_ID',
 
   // Kontak (GANTI semua dengan data asli)

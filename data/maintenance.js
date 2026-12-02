@@ -5,7 +5,7 @@
 //    di Hostinger. Environment variable selalu mengalahkan nilai `enabled` di bawah.
 //  - Selama aktif semua halaman membalas 503 + halaman "Sedang Perbaikan".
 //    Gambar/CSS/JS, robots.txt, dan sitemap tetap jalan.
-//  - Pemilik tetap bisa melihat situs asli lewat:  https://sonindografika.com/?preview=<KUNCI>
+//  - Pemilik tetap bisa melihat situs asli lewat:  https://limaplastik.com/?preview=<KUNCI>
 //    (kunci TIDAK disimpan di repo; hanya hash SHA-256-nya. Simpan kuncinya baik-baik.)
 //    Matikan pratinjau di browser: buka  /?preview=off
 // =====================================================================
