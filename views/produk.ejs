@@ -4,7 +4,7 @@
   <div class="container">
     <ol class="breadcrumb" aria-label="Breadcrumb"><li><a href="/">Home</a></li><li aria-current="page">Produk</li></ol>
     <h1 class="display">Produk Kami</h1>
-    <p class="lead">Kantong plastik HD dan PP untuk berbagai kebutuhan usaha, tersedia polos maupun sablon logo custom.</p>
+    <p class="lead">Dua produk andalan kami untuk usaha laundry: <strong>Plastik PP Kantong</strong> dan <strong>Plastik HD Jinjing 3 Jari</strong>, tersedia polos maupun sablon motif laundry.</p>
   </div>
 </section>
 
@@ -12,49 +12,52 @@
 <section class="section" style="padding-top:48px" aria-labelledby="katalog-title">
   <div class="container">
     <h2 id="katalog-title" class="sr-only" style="position:absolute;left:-9999px">Katalog produk</h2>
-    <div class="filter-bar" role="group" aria-label="Filter bahan" data-filter>
-      <button type="button" data-value="all" aria-pressed="true">Semua</button>
-      <button type="button" data-value="hd" aria-pressed="false">Plastik HD</button>
-      <button type="button" data-value="pp" aria-pressed="false">Plastik PP</button>
-    </div>
-    <div class="product-grid">
+    <div class="product-grid product-grid--two">
       <% products.forEach(function (p) { %><%- include('partials/product-card', { p: p }) %><% }) %>
     </div>
   </div>
 </section>
 
-<!-- Detail bahan -->
-<section class="section" style="padding-top:0" aria-labelledby="bahan-title">
+<!-- Detail produk -->
+<section class="section" style="padding-top:0" aria-labelledby="detail-title">
   <div class="container">
     <div class="section-head">
       <div>
-        <span class="eyebrow">Mengenal Bahan</span>
-        <h2 id="bahan-title" class="h-section" style="margin-top:18px">Kelebihan &amp; kegunaan <em>HD dan PP</em></h2>
-        <p class="lead">Pahami karakter masing-masing bahan agar kemasan sesuai dengan produk Anda.</p>
+        <span class="eyebrow">Detail Produk</span>
+        <h2 id="detail-title" class="h-section" style="margin-top:18px">Ukuran, isi &amp; <em>kelebihan</em></h2>
+        <p class="lead">Pilih ukuran sesuai berat cucian pelanggan Anda. Harga menyesuaikan ukuran dan jumlah pesanan.</p>
       </div>
     </div>
 
-    <% Object.values(materials).forEach(function (m) { %>
-    <article id="<%= m.key %>" class="card material-detail <%= m.key %> reveal" style="scroll-margin-top: calc(var(--header-h) + 20px)">
-      <div class="md-visual">
-        <span class="badge <%= m.key %>"><%= m.key.toUpperCase() %></span>
-        <img src="/img/<%= m.key === 'hd' ? 'produk-kresek-hd' : 'produk-pp-bening' %>.svg" alt="Contoh <%= m.name %>" width="300" height="340" loading="lazy">
+    <% products.forEach(function (p) { const m = materials[p.material]; %>
+    <article id="<%= p.slug %>" class="card product-detail <%= p.material %> reveal" style="scroll-margin-top: calc(var(--header-h) + 20px)">
+      <div class="pd-visual">
+        <img class="pd-main" src="<%= p.image %>" srcset="<%= p.imageSmall %> 600w, <%= p.image %> 1200w" sizes="(max-width: 900px) 100vw, 520px"
+             alt="Katalog <%= p.name %>: varian polos dan sablon motif laundry beserta tabel ukuran" width="1200" height="1200" loading="lazy">
+        <% p.gallery.forEach(function (g) { %>
+        <img class="pd-extra" src="<%= g.small %>" srcset="<%= g.small %> 600w, <%= g.src %> 1080w" sizes="(max-width: 900px) 100vw, 520px" alt="<%= g.alt %>" width="600" height="600" loading="lazy">
+        <% }) %>
       </div>
-      <div class="md-body">
-        <h2><%= m.name %></h2>
+      <div class="pd-body">
+        <span class="badge <%= p.material %> pd-badge"><%= m.name %></span>
+        <h2><%= p.name %></h2>
         <p class="sub"><%= m.fullName %></p>
-        <p><%= m.summary %></p>
-        <div class="md-cols">
-          <div>
-            <h3>Kelebihan</h3>
-            <ul class="check-list"><% m.advantages.forEach(function (x) { %><li><%- include('partials/icon', { name: 'check' }) %><%= x %></li><% }) %></ul>
-          </div>
-          <div>
-            <h3>Kegunaan</h3>
-            <ul class="check-list"><% m.uses.forEach(function (x) { %><li><%- include('partials/icon', { name: 'leaf' }) %><%= x %></li><% }) %></ul>
-          </div>
+        <p class="pd-desc"><%= p.desc %></p>
+        <ul class="chips pd-chips"><% p.specs.forEach(function (s) { %><li><%= s %></li><% }) %></ul>
+
+        <h3 class="pd-h3"><%= p.sizesTitle %></h3>
+        <div class="table-wrap pd-table">
+          <table>
+            <thead><tr><% p.sizesHead.forEach(function (h) { %><th><%= h %></th><% }) %></tr></thead>
+            <tbody><% p.sizes.forEach(function (row) { %><tr><% row.forEach(function (c) { %><td><%= c %></td><% }) %></tr><% }) %></tbody>
+          </table>
         </div>
-        <a class="d-btn d-btn-primary" style="margin-top:30px" href="<%= site.whatsappLink('Halo LIMA PLASTIK, saya ingin tanya harga ' + m.name + '.') %>" target="_blank" rel="noopener">Tanya Harga <%= m.name %></a>
+        <% if (p.sizesNote) { %><p class="pd-note"><%= p.sizesNote %></p><% } %>
+
+        <h3 class="pd-h3">Kelebihan bahan <%= p.material.toUpperCase() %></h3>
+        <ul class="check-list pd-adv"><% m.advantages.slice(0, 4).forEach(function (x) { %><li><%- include('partials/icon', { name: 'check' }) %><%= x %></li><% }) %></ul>
+
+        <a class="d-btn d-btn-primary d-btn-lg" href="<%= site.whatsappLink('Halo LIMA PLASTIK, saya ingin pesan ' + p.name + '. Mohon info harga dan ukuran yang tersedia.') %>" target="_blank" rel="noopener"><%- include('partials/icon', { name: 'whatsapp', s: 20 }) %> Pesan <%= p.name %></a>
       </div>
     </article>
     <% }) %>

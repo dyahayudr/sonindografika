@@ -181,7 +181,7 @@ app.get('/', (req, res) => {
     title: 'LIMA PLASTIK – Produsen Plastik HD & PP Jabodetabek',
     description:
       'LIMA PLASTIK memproduksi kantong plastik HD dan PP, polos maupun sablon logo custom. Melayani Jakarta, Bogor, Depok, Tangerang, dan Bekasi.',
-    products: products.slice(0, 4),
+    products,
     materials,
     articles: articles.slice(0, 3),
     schemas: [orgSchema, { '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: site.url }],

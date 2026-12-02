@@ -284,6 +284,44 @@ button:where(:not(.d-btn)) { font: inherit; color: inherit; cursor: pointer; }
 .product-media { position: relative; aspect-ratio: 4 / 3.3; display: grid; place-items: center; background: radial-gradient(70% 70% at 50% 60%, rgba(109, 91, 255, .25), transparent 70%); }
 .product-media img { width: 62%; transition: transform .5s var(--ease); filter: drop-shadow(0 22px 30px rgba(0, 0, 0, .5)); }
 .product-card:hover .product-media img { transform: scale(1.06) rotate(-2deg); }
+/* Kartu produk dengan foto asli (persegi, memenuhi kartu) */
+.product-grid--two { grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }
+.product-media--photo { aspect-ratio: 1 / 1; background: #2a0e55; overflow: hidden; }
+.product-media--photo img { width: 100%; height: 100%; object-fit: cover; filter: none; }
+.product-card:hover .product-media--photo img { transform: scale(1.04); }
+.product-media--photo .badge { z-index: 1; }
+.product-card h3 a::after { content: ''; position: absolute; inset: 0; z-index: 2; }
+.product-card .link-arrow { margin-top: 6px; }
+
+/* Foto produk sebagai preview di Home & Tentang */
+.split-visual .split-photo { width: 100%; height: auto; border-radius: calc(var(--radius) - 12px); filter: drop-shadow(0 24px 40px rgba(0, 0, 0, .45)); }
+.material-card .material-photo { width: 140px; height: 140px; object-fit: cover; border-radius: 18px; filter: none; box-shadow: 0 16px 30px -12px rgba(0, 0, 0, .6); }
+.bento-photo .bento-img--photo { right: 20px; bottom: 20px; width: 46%; aspect-ratio: 1; object-fit: cover; border-radius: 18px; opacity: 1; box-shadow: 0 18px 40px -14px rgba(0, 0, 0, .7); }
+@media (max-width: 640px) { .material-card .material-photo { width: 90px; height: 90px; border-radius: 14px; } }
+
+/* Detail produk (halaman Produk) */
+.product-detail { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 0; }
+.product-detail + .product-detail { margin-top: 28px; }
+.pd-visual { display: grid; gap: 12px; padding: 16px; align-content: start; border-right: 1px solid var(--border); background: radial-gradient(60% 60% at 50% 40%, rgba(109, 91, 255, .18), transparent 75%); }
+.pd-visual img { width: 100%; height: auto; border-radius: calc(var(--radius) - 10px); }
+.pd-body { padding: clamp(24px, 4vw, 44px); display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.pd-badge { position: static; }
+.pd-body h2 { font-size: clamp(28px, 3.4vw, 40px); font-weight: 300; letter-spacing: -0.03em; }
+.pd-body .sub { color: var(--muted-2); font-size: 14px; margin-top: -6px; }
+.pd-desc { color: var(--muted); }
+.pd-chips { padding-top: 0; margin-top: 0; }
+.pd-h3 { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: #cfc4ff; font-weight: 600; margin-top: 14px; }
+.pd-table { width: 100%; margin: 0; }
+.pd-table table { min-width: 0; font-size: 14.5px; }
+.pd-table td:first-child { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.pd-note { font-size: 13.5px; color: var(--muted-2); margin-top: -4px; }
+.pd-adv { margin: 0 0 10px; font-size: 14.5px; gap: 8px; }
+@media (max-width: 900px) {
+  .product-detail { grid-template-columns: 1fr; }
+  .pd-visual { border-right: 0; border-bottom: 1px solid var(--border); }
+  .pd-body .d-btn { width: 100%; }
+}
+@media (max-width: 640px) { .pd-table td:first-child { white-space: normal; } }
 .badge { position: absolute; top: 16px; left: 16px; font-size: 14px; font-weight: 600; letter-spacing: .04em; padding: 5px 12px; border-radius: 999px; background: rgba(10, 6, 17, .6); border: 1px solid var(--border-2); }
 .badge.hd { color: #c7b8ff; }
 .badge.pp { color: #9fe0ff; }

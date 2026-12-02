@@ -20,15 +20,15 @@
       <article class="card bento-photo reveal">
         <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
         <span class="tag">Plastik HD</span>
-        <img class="bento-img" src="/img/produk-kresek-hd.svg" alt="" width="300" height="340" loading="lazy">
+        <img class="bento-img bento-img--photo" src="/img/produk/hd-jinjing-3-jari-600.jpg" alt="" width="600" height="600" loading="lazy">
         <h3>Kuat untuk beban berat</h3>
       </article>
 
       <article class="card bento-violet reveal">
         <div class="orbit" aria-hidden="true"></div>
         <div>
-          <small><%- include('partials/icon', { name: 'sparkle', s: 16 }) %> Food Grade</small>
-          <h3>Plastik PP bening untuk kemasan makanan</h3>
+          <small><%- include('partials/icon', { name: 'sparkle', s: 16 }) %> Bening &amp; Rapi</small>
+          <h3>Plastik PP Kantong untuk cucian laundry</h3>
         </div>
       </article>
 
@@ -74,7 +74,7 @@
 <section class="section" aria-labelledby="about-title">
   <div class="container split">
     <div class="card split-visual reveal">
-      <img src="/img/produk-custom.svg" alt="Kantong plastik sablon logo custom" width="300" height="340" loading="lazy">
+      <img class="split-photo" src="/img/produk/pp-kantong-foto-600.jpg" srcset="/img/produk/pp-kantong-foto-600.jpg 600w, /img/produk/pp-kantong-foto.jpg 1080w" sizes="(max-width: 900px) 100vw, 540px" alt="Plastik PP Kantong motif laundry membungkus pakaian terlipat" width="600" height="600" loading="lazy">
     </div>
     <div class="reveal">
       <span class="eyebrow">Tentang Kami</span>
@@ -97,7 +97,7 @@
       <div>
         <span class="eyebrow">Produk Kami</span>
         <h2 id="produk-title" class="h-section" style="margin-top:18px">Pilihan plastik <em>HD &amp; PP</em></h2>
-        <p class="lead">Dari kantong kresek belanja sampai plastik bening untuk kemasan makanan.</p>
+        <p class="lead">Dua produk andalan untuk usaha laundry: Plastik PP Kantong dan Plastik HD Jinjing 3 Jari.</p>
       </div>
       <a class="d-btn d-btn-outline" href="/produk">Semua Produk <%- include('partials/icon', { name: 'arrow', s: 18 }) %></a>
     </div>
@@ -112,9 +112,9 @@
           <h3><%= m.name %></h3>
           <p class="sub"><%= m.fullName %></p>
           <p><%= m.summary %></p>
-          <a class="link-arrow" href="/produk#<%= m.key %>">Kelebihan &amp; kegunaan <%- include('partials/icon', { name: 'arrow', s: 18 }) %></a>
+          <a class="link-arrow" href="/produk#<%= m.product %>">Kelebihan &amp; kegunaan <%- include('partials/icon', { name: 'arrow', s: 18 }) %></a>
         </div>
-        <img src="/img/<%= m.key === 'hd' ? 'produk-kresek-hd' : 'produk-pp-bening' %>.svg" alt="" width="140" height="160" loading="lazy">
+        <img class="material-photo" src="/img/produk/<%= m.key === 'hd' ? 'hd-jinjing-3-jari' : 'pp-kantong-foto' %>-600.jpg" alt="" width="140" height="140" loading="lazy">
       </article>
       <% }) %>
     </div>

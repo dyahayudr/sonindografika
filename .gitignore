@@ -9,3 +9,7 @@ brief/
 
 # File mentah dari desainer
 *.zip
+
+# Bahan mentah dari pemilik (foto/logo asli)
+photo produk sementara/
+logo/

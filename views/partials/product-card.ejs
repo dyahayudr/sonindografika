@@ -1,11 +1,13 @@
 <article class="card card-hover product-card reveal" data-material="<%= p.material %>">
-  <div class="product-media">
+  <div class="product-media product-media--photo">
     <span class="badge <%= p.material %>"><%= p.material.toUpperCase() %></span>
-    <img src="<%= p.image %>" alt="<%= p.name %> – plastik <%= p.material.toUpperCase() %> LIMA PLASTIK" width="300" height="340" loading="lazy">
+    <img src="<%= p.imageSmall || p.image %>" srcset="<%= p.imageSmall %> 600w, <%= p.image %> 1200w" sizes="(max-width: 640px) 100vw, 560px"
+         alt="<%= p.name %>, plastik laundry <%= p.material.toUpperCase() %> dari <%= site.name %>" width="600" height="600" loading="lazy">
   </div>
   <div class="product-body">
-    <h3><%= p.name %></h3>
+    <h3><a href="/produk#<%= p.slug %>"><%= p.name %></a></h3>
     <p><%= p.desc %></p>
     <ul class="chips"><% p.specs.forEach(function (s) { %><li><%= s %></li><% }) %></ul>
+    <span class="link-arrow">Lihat ukuran &amp; harga <%- include('icon', { name: 'arrow', s: 18 }) %></span>
   </div>
 </article>
