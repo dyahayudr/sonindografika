@@ -233,7 +233,8 @@ button:where(:not(.d-btn)) { font: inherit; color: inherit; cursor: pointer; }
 .bento-photo .bars i:nth-child(3) { height: 100%; animation-delay: .2s; } .bento-photo .bars i:nth-child(4) { height: 60%; animation-delay: .3s; }
 .bento-photo .bars i:nth-child(5) { height: 30%; animation-delay: .4s; }
 @keyframes bars { 50% { transform: scaleY(.45); } }
-.bento-photo h3 { position: relative; font-size: 26px; font-weight: 300; max-width: 9ch; }
+/* Lebar judul dibatasi ke sisi kiri agar tidak menabrak foto produk (foto ±46% di kanan) */
+.bento-photo h3 { position: relative; font-size: 26px; font-weight: 300; max-width: calc(54% - 40px); line-height: 1.2; }
 
 .bento-violet {
   min-height: 260px; padding: 32px; background: linear-gradient(140deg, #8a6bff 0%, #5d45f2 60%, #4a35d9 100%);
