@@ -48,6 +48,18 @@ app.use((req, res, next) => {
   });
   next();
 });
+
+// Hanya domain utama (site.url) yang boleh diindeks mesin pencari.
+// Host lain (domain lama sonindografika.com, domain sementara Hostinger, akses langsung ke IP/origin)
+// mendapat X-Robots-Tag: noindex. localhost dikecualikan untuk pengembangan.
+const PRIMARY_HOST = new URL(site.url).hostname.toLowerCase();
+app.use((req, res, next) => {
+  const host = String(req.hostname || '').toLowerCase();
+  if (!process.env.STATIC_BUILD && host && host !== PRIMARY_HOST && !['localhost', '127.0.0.1', '::1'].includes(host)) {
+    res.set('X-Robots-Tag', 'noindex, nofollow');
+  }
+  next();
+});
 app.use(express.static(path.join(__dirname, 'public'), { maxAge: '7d' }));
 
 const nav = [
@@ -70,6 +82,8 @@ app.use((req, res, next) => {
   res.locals.year = new Date().getFullYear();
   res.locals.assetVersion = ASSET_VERSION;
   res.locals.ogImage = site.url + '/img/og-image.jpg';
+  // Mirror GitHub Pages (NOINDEX=1 di workflow) tidak boleh diindeks: hanya limaplastik.com.
+  if (process.env.NOINDEX === '1') res.locals.noindex = true;
 
   // Cache-busting gambar: tambahkan ?v=<versi> ke setiap src/href="/img/..." di HTML yang dirender,
   // supaya gambar yang diganti langsung tampil (tidak tertahan cache Cloudflare / browser).
