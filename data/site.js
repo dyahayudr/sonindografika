@@ -34,13 +34,19 @@ const site = {
     { days: 'Minggu & Tanggal Merah', time: 'Tutup' },
   ],
 
+  // Akun sosial media yang tampil di footer, halaman Kontak, dan schema sameAs.
   socials: [
     { name: 'Instagram', handle: '@limaplastik', url: 'https://www.instagram.com/limaplastik', icon: 'instagram' },
+    { name: 'Threads', handle: '@limaplastik', url: 'https://www.threads.com/@limaplastik', icon: 'threads' },
     { name: 'Facebook', handle: 'LIMA PLASTIK', url: 'https://www.facebook.com/profile.php?id=61596870005870', icon: 'facebook' },
-    // TikTok, YouTube, Tokopedia di bawah masih CONTOH (akun belum ada / belum dikirim)
-    { name: 'TikTok', handle: '@sonindografika', url: 'https://tiktok.com/@sonindografika', icon: 'tiktok' },
-    { name: 'YouTube', handle: 'LIMA PLASTIK', url: 'https://youtube.com/@sonindografika', icon: 'youtube' },
-    { name: 'Tokopedia', handle: 'LIMA PLASTIK', url: 'https://tokopedia.com/sonindografika', icon: 'shop' },
+  ],
+  // Belum punya akun resmi: TIDAK ditampilkan. Isi url lalu pindahkan ke `socials` di atas saat akunnya sudah ada.
+  // (Cek 2026-12-07: tiktok.com/@sonindografika & @limaplastik tidak ada, youtube.com/@sonindografika 404,
+  //  tokopedia.com/limaplastik adalah toko orang lain di Kota Bekasi, jangan dipakai.)
+  socialsPending: [
+    { name: 'TikTok', handle: '', url: '', icon: 'tiktok' },
+    { name: 'YouTube', handle: '', url: '', icon: 'youtube' },
+    { name: 'Tokopedia', handle: '', url: '', icon: 'shop' },
   ],
 
   // Angka-angka di beranda (GANTI sesuai fakta perusahaan)
